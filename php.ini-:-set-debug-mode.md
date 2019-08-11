@@ -12,7 +12,8 @@ Loaded Configuration File => /etc/php/7.2/cli/php.ini
 Scan this dir for additional .ini files => /etc/php/7.2/cli/conf.d
 
 # What is the current conf ?
-<?php
+\<\?php
   print "hello php!";
+
   phpinfo();
-?>
+\?\>
