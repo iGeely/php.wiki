@@ -6,3 +6,6 @@
 \?\>
 
 Will display the location of php.ini and all config.
+
+
+Note:  please restart apache after editing php.ini!
